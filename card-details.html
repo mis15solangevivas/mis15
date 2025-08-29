@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Detalles de Tarjeta - Solange Mis 15 Años</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400..700&family=Great+Vibes&family=Montserrat:wght@300;400;700&family=Parisienne&family=Playfair+Display:ital@1&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" integrity="sha512-..." crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <style>
+        /* Specific styles for card-details page */
+        body {
+            display: flex;
+            flex-direction: column;
+            min-height: 100vh;
+            justify-content: center;
+            align-items: center;
+            background-image: var(--bg-roses); /* Use the global rose background */
+            background-size: cover;
+            background-position: center;
+            background-repeat: no-repeat;
+            padding: 2rem;
+            box-sizing: border-box;
+            font-family: var(--font-sans-serif);
+            color: var(--color-text-dark);
+            text-align: center;
+        }
+
+        .card-details-container {
+            background-color: var(--color-white); /* White background */
+            border-radius: 15px;
+            box-shadow: 0 8px 25px rgba(0, 0, 0, 0.1);
+            padding: 3rem;
+            max-width: 600px;
+            width: 100%;
+            text-align: center;
+            position: relative;
+            z-index: 1; /* Above any potential body overlay */
+        }
+        
+        .card-details-container::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(255, 255, 255, 0.85); /* Semi-transparent white overlay */
+            z-index: -1;
+            border-radius: 15px;
+        }
+
+        .card-details-container h2 {
+            font-family: var(--font-section-title); /* Use the global section title font */
+            font-size: 3.5rem;
+            font-weight: 700;
+            color: var(--color-tertiary);
+            margin-bottom: 2rem;
+        }
+
+        .card-details-container p {
+            font-size: 1.1rem;
+            color: var(--color-text-dark);
+            margin-bottom: 1rem;
+            line-height: 1.8;
+        }
+
+        .card-details-container strong {
+            color: var(--color-primary);
+            font-weight: 700;
+        }
+
+        .back-link {
+            display: inline-block;
+            margin-top: 2.5rem;
+            padding: 0.8rem 2rem;
+            background-color: var(--color-secondary);
+            color: var(--color-white);
+            border-radius: 50px;
+            font-weight: 700;
+            text-transform: uppercase;
+            transition: all 0.3s ease;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+            text-decoration: none; /* Remove underline from link */
+        }
+
+        .back-link:hover {
+            background-color: #c09d30;
+            transform: translateY(-2px);
+            box-shadow: 0 6px 15px rgba(0, 0, 0, 0.15);
+        }
+
+        @media (max-width: 768px) {
+            .card-details-container {
+                padding: 2rem;
+            }
+            .card-details-container h2 {
+                font-size: 2.5rem;
+            }
+            .card-details-container p {
+                font-size: 1rem;
+            }
+            .back-link {
+                padding: 0.7rem 1.5rem;
+                font-size: 0.9rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="card-details-container">
+        <h2>Detalles de Tarjeta</h2>
+        <p>Agradecemos sinceramente tu generosidad. Si deseas contribuir con un regalo en efectivo, aquí tienes la información para hacerlo:</p>
+        <p><strong>Valor Deseado:</strong> 40.000ars</p>
+        <p><strong>CBU:</strong> 0000000000000000000000 <br>(Solicitar al anfitrión por WhatsApp)</p>
+        <p><strong>Alias:</strong> pao.la16</p>
+        <a href="index.html" class="back-link">Volver a la Invitación</a>
+    </div>
+</body>
+</html>
